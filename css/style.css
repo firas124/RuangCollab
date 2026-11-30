@@ -1,0 +1,80 @@
+:root {
+  --rk-primary: #2d7a78;
+  --rk-primary-dark: #215b59;
+  --rk-primary-light: #e6f4f1;
+  --rk-sdg: #19486a;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.text-rk {
+  color: var(--rk-primary) !important;
+}
+
+.bg-rk-light {
+  background-color: var(--rk-primary-light) !important;
+}
+
+.bg-sdg {
+  background-color: var(--rk-sdg) !important;
+}
+
+.hero-rk {
+  background-color: var(--rk-primary-light);
+}
+
+.btn-rk {
+  background-color: var(--rk-primary);
+  border-color: var(--rk-primary);
+  color: #ffffff;
+}
+
+.btn-rk:hover,
+.btn-rk:focus {
+  background-color: var(--rk-primary-dark);
+  border-color: var(--rk-primary-dark);
+  color: #ffffff;
+}
+
+.btn-outline-rk {
+  border-color: var(--rk-primary);
+  color: var(--rk-primary);
+  background-color: transparent;
+}
+
+.btn-outline-rk:hover,
+.btn-outline-rk.active {
+  background-color: var(--rk-primary);
+  border-color: var(--rk-primary);
+  color: #ffffff;
+}
+
+.border-rk-start {
+  border-left: 4px solid var(--rk-primary) !important;
+}
+
+.border-rk-dashed {
+  border: 1px dashed var(--rk-primary) !important;
+}
+
+.card-hover {
+  transition: transform 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+}
+
+.draft-box {
+  min-height: 250px;
+}
+
+.avatar-circle {
+  width: 68px;
+  height: 68px;
+  background-color: var(--rk-primary);
+}

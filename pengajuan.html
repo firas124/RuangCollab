@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator Pesan Penawaran &mdash; RuangKolab</title>
+  <link rel="icon" type="image/png" href="assets/Logo.png?v=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-2">
+    <div class="container">
+      <a href="index.html" class="navbar-brand d-inline-flex align-items-center gap-2 fw-bolder fs-4 text-dark mb-0">
+        <img src="assets/Logo.png" alt="Logo RuangKolab" width="36" height="36" class="rounded-circle">
+        <span>Ruang<span class="text-rk">Kolab</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarUtama"
+        aria-controls="navbarUtama" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarUtama">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a href="index.html" class="nav-link text-secondary">Beranda</a></li>
+          <li class="nav-item"><a href="mitra.html" class="nav-link text-secondary">Katalog Mitra</a></li>
+          <li class="nav-item"><a href="panduan.html" class="nav-link text-secondary">Panduan</a></li>
+          <li class="nav-item"><a href="acara.html" class="nav-link text-secondary">Agenda Acara</a></li>
+          <li class="nav-item"><a href="pengajuan.html" class="nav-link fw-bold text-rk active"
+              aria-current="page">Ajukan Kolaborasi</a></li>
+          <li class="nav-item"><a href="tentang.html" class="nav-link text-secondary">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="bg-rk-light py-5 border-bottom">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-7">
+            <span class="badge rounded-pill bg-white text-rk px-3 py-2 mb-2">Fitur Otomasi Komunikasi</span>
+            <h1 class="fw-bold mb-2">Generator Pesan Penawaran</h1>
+            <p class="text-secondary mb-0">Susun pesan penawaran sponsorship secara otomatis untuk penyelenggara acara
+              maupun sponsor, lalu salin atau kirim langsung ke WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <div class="bg-white p-4 rounded-4 border shadow-sm">
+              <h2 class="h4 fw-bold mb-1">Detail Penawaran</h2>
+              <p class="text-secondary small mb-3">Pilih peran dan gaya bahasa, lalu lengkapi detail kolaborasi.</p>
+
+              <div id="formAlert" class="alert d-none" role="alert"></div>
+
+              <form id="kolaborasiForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-7">
+                    <label for="modePeran" class="form-label fw-semibold small">Mode Pengirim *</label>
+                    <select class="form-select" id="modePeran">
+                      <option value="eo-ke-sponsor">Penyelenggara Menghubungi Sponsor</option>
+                      <option value="sponsor-ke-eo">Sponsor Menghubungi Penyelenggara</option>
+                    </select>
+                  </div>
+
+                  <div class="col-sm-5">
+                    <label for="gayaBahasa" class="form-label fw-semibold small">Gaya Bahasa *</label>
+                    <select class="form-select" id="gayaBahasa">
+                      <option value="semi-formal">Semi-Formal</option>
+                      <option value="formal">Formal &amp; Profesional</option>
+                      <option value="santai">Santai &amp; Sopan</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="namaPengirim" class="form-label fw-semibold small">Nama Pengirim / Organisasi / Brand
+                      *</label>
+                    <input type="text" class="form-control" id="namaPengirim"
+                      placeholder="Contoh: Raka (Himpunan Mahasiswa SI)" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="namaTujuan" class="form-label fw-semibold small">Nama Perusahaan / Panitia Tujuan
+                      *</label>
+                    <input type="text" class="form-control" id="namaTujuan" placeholder="Contoh: Kopi Titik Temu"
+                      required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="namaAcara" class="form-label fw-semibold small">Nama Kegiatan / Acara *</label>
+                    <input type="text" class="form-control" id="namaAcara"
+                      placeholder="Contoh: Workshop Digitalisasi UMKM Lokal" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="jenisDukungan" class="form-label fw-semibold small">Bentuk Dukungan yang Diharapkan /
+                      Ditawarkan *</label>
+                    <input type="text" class="form-control" id="jenisDukungan"
+                      placeholder="Contoh: 50 paket konsumsi atau dana sponsorship Rp 3.000.000" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="timbalBalik" class="form-label fw-semibold small">Benefit / Timbal Balik *</label>
+                    <textarea class="form-control" id="timbalBalik" rows="2"
+                      placeholder="Contoh: Logo di poster utama, 1 stan promosi, dan publikasi Instagram"
+                      required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="kontakPengirim" class="form-label fw-semibold small">Kontak WhatsApp / Instagram
+                      Pengirim</label>
+                    <input type="text" class="form-control" id="kontakPengirim"
+                      placeholder="Contoh: 0812-7700-1122 / @himasifo.unri">
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-rk rounded-pill w-100 fw-semibold py-2">Buat Pesan</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="bg-white p-4 rounded-4 border shadow-sm">
+              <h2 class="h4 fw-bold mb-1">Hasil Pesan Penawaran</h2>
+              <p class="text-secondary small mb-3">Teks pesan di bawah ini dapat diedit langsung sebelum disalin atau
+                dikirim.</p>
+
+              <textarea class="form-control bg-light border-rk-dashed rounded-3 p-3 small mb-3 draft-box"
+                id="draftPreview" rows="11"
+                placeholder="Isi formulir di sebelah kiri lalu klik 'Buat Pesan'..."></textarea>
+
+              <div class="row g-2 mb-3">
+                <div class="col-auto">
+                  <button type="button" class="btn btn-outline-rk rounded-pill fw-semibold border-2 px-4"
+                    id="btnSalinDraf">Salin Pesan</button>
+                </div>
+                <div class="col-auto">
+                  <button type="button" class="btn btn-outline-secondary rounded-pill fw-semibold px-4"
+                    id="btnResetForm">Reset Form</button>
+                </div>
+              </div>
+
+              <div class="border-top pt-3">
+                <p class="small fw-semibold mb-2">Kirim Langsung ke Mitra Tujuan (Opsional):</p>
+                <div class="row g-2">
+                  <div class="col-sm-6">
+                    <div class="input-group input-group-sm">
+                      <input type="tel" class="form-control" id="waTujuan" placeholder="No. WA (0812...)">
+                      <button type="button" class="btn btn-rk fw-semibold" id="btnKirimWa">WhatsApp</button>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="input-group input-group-sm">
+                      <input type="text" class="form-control" id="igTujuan" placeholder="IG (@username)">
+                      <button type="button" class="btn btn-outline-rk fw-semibold" id="btnBukaIg">Instagram</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-top pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <h4 class="h6 fw-bold mb-3">RuangKolab</h4>
+          <p class="text-secondary small mb-0">Platform pencocokan kemitraan dan sponsorship untuk mendukung acara
+            komunitas dan pertumbuhan UMKM lokal.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Navigasi</h4>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2"><a href="mitra.html" class="text-decoration-none text-secondary">Katalog Mitra</a></li>
+            <li class="mb-2"><a href="panduan.html" class="text-decoration-none text-secondary">Panduan Kemitraan</a>
+            </li>
+            <li class="mb-2"><a href="acara.html" class="text-decoration-none text-secondary">Agenda Acara</a></li>
+            <li><a href="pengajuan.html" class="text-decoration-none text-secondary">Generator Pesan</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Kontak</h4>
+          <p class="text-secondary small mb-1">Email: halo@ruangkolab.id</p>
+          <p class="text-secondary small mb-0">Lokasi: Pekanbaru, Riau</p>
+        </div>
+      </div>
+      <div class="row border-top pt-3">
+        <div class="col-12 text-center text-secondary small">
+          <p class="mb-0">&copy; 2026 RuangKolab &mdash; Tugas Pengembangan Antarmuka Pengguna Sistem Informasi.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Mitra &amp; Sponsor &mdash; RuangKolab</title>
+  <link rel="icon" type="image/png" href="assets/Logo.png?v=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-2">
+    <div class="container">
+      <a href="index.html" class="navbar-brand d-inline-flex align-items-center gap-2 fw-bolder fs-4 text-dark mb-0">
+        <img src="assets/Logo.png" alt="Logo RuangKolab" width="36" height="36" class="rounded-circle">
+        <span>Ruang<span class="text-rk">Kolab</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarUtama" aria-controls="navbarUtama" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarUtama">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a href="index.html" class="nav-link text-secondary">Beranda</a></li>
+          <li class="nav-item"><a href="mitra.html" class="nav-link fw-bold text-rk active" aria-current="page">Katalog Mitra</a></li>
+          <li class="nav-item"><a href="panduan.html" class="nav-link text-secondary">Panduan</a></li>
+          <li class="nav-item"><a href="acara.html" class="nav-link text-secondary">Agenda Acara</a></li>
+          <li class="nav-item"><a href="pengajuan.html" class="nav-link text-secondary">Ajukan Kolaborasi</a></li>
+          <li class="nav-item"><a href="tentang.html" class="nav-link text-secondary">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="bg-rk-light py-5 border-bottom">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <span class="badge rounded-pill bg-white text-rk px-3 py-2 mb-2">Direktori UMKM &amp; Sponsor</span>
+            <h1 class="fw-bold mb-2">Katalog Mitra Kolaborasi</h1>
+            <p class="text-secondary mb-3">Temukan mitra penyedia konsumsi, tempat kegiatan, media publikasi, hingga perlengkapan acara, atau publikasikan profil sponsorship Anda.</p>
+            <button type="button" class="btn btn-rk rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modalTambahMitra">+ Publikasikan Sponsorship</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-12">
+            <div class="bg-white p-4 rounded-4 shadow-sm border">
+              <div class="row g-3 align-items-end">
+                <div class="col-lg-5">
+                  <label for="searchMitra" class="form-label small fw-bold text-rk">Cari Nama Mitra atau Dukungan</label>
+                  <input type="text" class="form-control" id="searchMitra" placeholder="Ketik contoh: kopi, ruang, cetak, media...">
+                </div>
+                <div class="col-lg-7">
+                  <div class="row g-2" id="filterButtons" role="group" aria-label="Filter kategori mitra">
+                    <div class="col-auto"><button type="button" class="btn btn-sm btn-outline-rk rounded-pill px-3 fw-semibold filter-btn active" data-filter="semua">Semua</button></div>
+                    <div class="col-auto"><button type="button" class="btn btn-sm btn-outline-rk rounded-pill px-3 fw-semibold filter-btn" data-filter="konsumsi">Konsumsi</button></div>
+                    <div class="col-auto"><button type="button" class="btn btn-sm btn-outline-rk rounded-pill px-3 fw-semibold filter-btn" data-filter="venue">Venue / Tempat</button></div>
+                    <div class="col-auto"><button type="button" class="btn btn-sm btn-outline-rk rounded-pill px-3 fw-semibold filter-btn" data-filter="media">Media Partner</button></div>
+                    <div class="col-auto"><button type="button" class="btn btn-sm btn-outline-rk rounded-pill px-3 fw-semibold filter-btn" data-filter="merchandise">Merchandise</button></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4" id="mitraGrid">
+          <!-- Kartu 1 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="venue" data-nama="kopi titik temu ruang diskusi venue">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Venue / Tempat</span>
+                <h3 class="h5 fw-bold mb-2">Kopi Titik Temu</h3>
+                <p class="text-secondary small">Menyediakan ruang pertemuan lantai 2 lengkap dengan proyektor dan Wi-Fi untuk diskusi komunitas atau seminar kecil.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Kapasitas:</strong> Maks. 45 peserta</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> Publikasi IG Story &amp; minimal pembelian 15 minuman</p>
+                  <a href="https://instagram.com/kopititiktemu" target="_blank" class="text-rk text-decoration-none me-3">@kopititiktemu</a>
+                  <a href="https://wa.me/6281234567801" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kartu 2 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="konsumsi" data-nama="roti hangat nusantara konsumsi kudapan snack">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Konsumsi</span>
+                <h3 class="h5 fw-bold mb-2">Roti Hangat Nusantara</h3>
+                <p class="text-secondary small">Dukungan paket kudapan kotak (roti isi &amp; air mineral) untuk pembicara, panitia, maupun peserta kegiatan sosial.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Kuota:</strong> 30 &ndash; 80 paket per acara</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> 1 meja stan promosi &amp; logo di poster</p>
+                  <a href="https://instagram.com/rotihangat.id" target="_blank" class="text-rk text-decoration-none me-3">@rotihangat.id</a>
+                  <a href="https://wa.me/6281234567802" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kartu 3 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="media" data-nama="suara kampus kota media partner publikasi">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Media Partner</span>
+                <h3 class="h5 fw-bold mb-2">Suara Kampus &amp; Kota</h3>
+                <p class="text-secondary small">Portal informasi kegiatan pemuda yang membantu publikasi poster acara, liputan singkat, dan rilis berita kegiatan.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Jangkauan:</strong> 18.000+ pengikut lokal</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> Penempatan logo media partner &amp; akses liputan</p>
+                  <a href="https://instagram.com/suarakampuskota" target="_blank" class="text-rk text-decoration-none me-3">@suarakampuskota</a>
+                  <a href="https://wa.me/6281234567803" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kartu 4 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="merchandise" data-nama="cetak cepat kreatif merchandise spanduk sertifikat lanyard">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Merchandise</span>
+                <h3 class="h5 fw-bold mb-2">Cetak Cepat Kreatif</h3>
+                <p class="text-secondary small">Percetakan UMKM yang mendukung kebutuhan cetak spanduk acara, ID card panitia, sertifikat pembicara, dan stiker.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Dukungan:</strong> Potongan 100% cetak spanduk &amp; 50 stiker</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> Penyebutan MC &amp; pembagian brosur di lokasi</p>
+                  <a href="https://instagram.com/cetakcepatkreatif" target="_blank" class="text-rk text-decoration-none me-3">@cetakcepatkreatif</a>
+                  <a href="https://wa.me/6281234567804" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kartu 5 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="venue" data-nama="taman baca aksara ruang terbuka aula">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Venue / Tempat</span>
+                <h3 class="h5 fw-bold mb-2">Taman Baca Aksara</h3>
+                <p class="text-secondary small">Pendopo terbuka yang asri dan ramah untuk kegiatan kelas literasi, pelatihan UMKM, maupun bazar buku komunitas.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Kapasitas:</strong> Maks. 60 peserta</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> Kolaborasi donasi 5 buku bacaan</p>
+                  <a href="https://instagram.com/tamanbacaaksara" target="_blank" class="text-rk text-decoration-none me-3">@tamanbacaaksara</a>
+                  <a href="https://wa.me/6281234567805" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kartu 6 -->
+          <div class="col-md-6 col-lg-4 mitra-item" data-kategori="konsumsi" data-nama="dapur sehat bunda konsumsi makan siang">
+            <article class="card h-100 rounded-4 border shadow-sm card-hover p-3">
+              <div class="card-body">
+                <span class="badge rounded-pill bg-rk-light text-rk px-3 py-2 mb-2">Konsumsi</span>
+                <h3 class="h5 fw-bold mb-2">Dapur Sehat Bunda</h3>
+                <p class="text-secondary small">Katering rumahan yang menyediakan paket makan siang bergizi untuk relawan kegiatan bakti sosial dan pelatihan.</p>
+                <div class="border-top pt-3 my-3 small">
+                  <p class="mb-1"><strong>Kuota:</strong> 25 &ndash; 50 porsi per kegiatan</p>
+                  <p class="mb-2"><strong>Timbal Balik:</strong> Testimoni video singkat &amp; tag akun media sosial</p>
+                  <a href="https://instagram.com/dapursehatbunda" target="_blank" class="text-rk text-decoration-none me-3">@dapursehatbunda</a>
+                  <a href="https://wa.me/6281234567806" target="_blank" class="text-rk text-decoration-none">WhatsApp</a>
+                </div>
+              </div>
+              <div class="card-footer bg-transparent border-0 pt-0">
+                <a href="pengajuan.html" class="btn btn-outline-rk rounded-pill fw-semibold border-2 w-100">Ajukan Kemitraan</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="row d-none" id="emptyMitra">
+          <div class="col-12 text-center py-5 text-secondary">
+            <p class="mb-0"><strong>Mitra tidak ditemukan.</strong> Coba gunakan kata kunci lain atau pilih kategori "Semua".</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Publikasikan Sponsorship -->
+  <div class="modal fade" id="modalTambahMitra" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Publikasikan Penawaran Sponsorship</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <form id="formTambahMitra">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Nama Perusahaan / Brand / UMKM *</label>
+              <input type="text" class="form-control" id="inputNamaMitra" placeholder="Contoh: Kedai Kopi Nusantara" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Kategori Dukungan *</label>
+              <select class="form-select" id="inputKategoriMitra" required>
+                <option value="konsumsi">Konsumsi</option>
+                <option value="venue">Venue / Tempat</option>
+                <option value="media">Media Partner</option>
+                <option value="merchandise">Merchandise</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Deskripsi Singkat Brand *</label>
+              <textarea class="form-control" id="inputDeskripsiMitra" rows="2" placeholder="Jelaskan profil usaha dan acara yang ingin disponsori..." required></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Bentuk &amp; Kuota Dukungan *</label>
+              <input type="text" class="form-control" id="inputDukunganMitra" placeholder="Contoh: 50 paket minuman / dana Rp 2.000.000" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Timbal Balik / Persyaratan *</label>
+              <input type="text" class="form-control" id="inputTimbalBalikMitra" placeholder="Contoh: Logo di poster &amp; 1 stan promosi" required>
+            </div>
+            <div class="row g-2">
+              <div class="col-6">
+                <label class="form-label small fw-semibold">Instagram *</label>
+                <input type="text" class="form-control" id="inputIgMitra" placeholder="@namabrand" required>
+              </div>
+              <div class="col-6">
+                <label class="form-label small fw-semibold">WhatsApp *</label>
+                <input type="tel" class="form-control" id="inputWaMitra" placeholder="081234567890" required>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light border rounded-pill px-3" data-bs-dismiss="modal">Batal</button>
+            <button type="submit" class="btn btn-rk rounded-pill px-4 fw-semibold">Publikasikan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-white border-top pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <h4 class="h6 fw-bold mb-3">RuangKolab</h4>
+          <p class="text-secondary small mb-0">Platform pencocokan kemitraan dan sponsorship untuk mendukung acara komunitas dan pertumbuhan UMKM lokal.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Navigasi</h4>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2"><a href="mitra.html" class="text-decoration-none text-secondary">Katalog Mitra</a></li>
+            <li class="mb-2"><a href="panduan.html" class="text-decoration-none text-secondary">Panduan Kemitraan</a></li>
+            <li class="mb-2"><a href="acara.html" class="text-decoration-none text-secondary">Agenda Acara</a></li>
+            <li><a href="pengajuan.html" class="text-decoration-none text-secondary">Generator Pesan</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Kontak</h4>
+          <p class="text-secondary small mb-1">Email: halo@ruangkolab.id</p>
+          <p class="text-secondary small mb-0">Lokasi: Pekanbaru, Riau</p>
+        </div>
+      </div>
+      <div class="row border-top pt-3">
+        <div class="col-12 text-center text-secondary small">
+          <p class="mb-0">&copy; 2026 RuangKolab &mdash; Tugas Pengembangan Antarmuka Pengguna Sistem Informasi.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
